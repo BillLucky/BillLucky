@@ -15,7 +15,7 @@ Here is a quick snapshot of who I am and what I'm up to:
 
 - **X (Twitter):** [@BillLi_AI](https://x.com/BillLi_AI)
 - **Website:** [libiao.ai](https://libiao.ai/)
-- My Chinese media channels: 微信视频号 & 抖音 | 大彪 Bill 的AI商业手记
+- My Chinese media channels: 微信视频号 & 抖音 | 大彪成长说
 
 
 ## Current Projects

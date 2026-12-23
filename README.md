@@ -32,3 +32,4 @@ Here is a quick snapshot of who I am and what I'm up to:
 - 🎵 [sayloop](https://github.com/BillLucky/sayloop) - Local-first speech studio and sentence-by-sentence language practice with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M).
 - 🗄️ [wizbackup](https://github.com/BillLucky/wizbackup) - Back up, decrypt, and migrate WizNote (为知笔记), a Chinese cloud note-taking app, with local Markdown/HTML archives and an Agent Skill.
 - 🗣️ [centum](https://centum.os.zhidun-ai.com/) - Video language practice. One film at a time. Free App on appstore and apk.
+- 🎬 [subtitle-cli](https://github.com/BillLucky/subtitle-cli) - Local bilingual subtitle generation and review with on-device speech recognition, a waveform editor, and synchronized SRT/WebVTT export.
